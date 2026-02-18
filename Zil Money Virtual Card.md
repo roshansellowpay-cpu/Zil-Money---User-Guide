@@ -15,3 +15,11 @@ Major points
 [Click for  more](wwww.zilmoney.com)
 
 [start today itself](www.zilmoney.com)
+
+# Features of Virtual Card
+1. Instant issuence
+2. Spend tracking and locking.
+3. Custom limits.
+
+## 2.1 Instant issuence
+The virtual cards comes with instant issuence 
